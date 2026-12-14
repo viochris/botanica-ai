@@ -65,7 +65,7 @@
 
 At a glance:
 
-| | |
+| Aspect | Details |
 |---|---|
 | **Type** | Full-stack web app (React SPA + Express API proxy) |
 | **What it does** | Plant identification, leaf-health diagnosis, 8-point care plan, watering tracker, AI chat, care guides |
